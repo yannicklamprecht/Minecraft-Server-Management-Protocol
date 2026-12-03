@@ -2,7 +2,7 @@ import java.util.Properties
 
 plugins {
     java
-    id("org.springframework.boot") version "4.1.2"
+    id("org.springframework.boot") version "4.2.0"
     id("gg.jte.gradle") version "3.2.5"
 }
 
@@ -19,7 +19,7 @@ java {
     }
 }
 
-val springBootVersion = "4.1.2"
+val springBootVersion = "4.2.0"
 val jteVersion = "3.2.5"
 
 dependencies {

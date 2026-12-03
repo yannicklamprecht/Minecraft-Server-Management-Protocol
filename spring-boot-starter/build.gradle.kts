@@ -15,8 +15,8 @@ java {
     }
 }
 
-val springBootVersion = "4.1.2"
-val jacksonVersion = "3.2.4"
+val springBootVersion = "4.2.0"
+val jacksonVersion = "3.3.0"
 val slf4jVersion = "2.0.20"
 
 dependencies {
