@@ -14,7 +14,7 @@ import java.util.Optional;
  * {@code generateMinecraftManagementSources} to refresh this mapping for new versions.
  */
 public final class ProtocolVersions {
-    public static final List<String> SUPPORTED_PROTOCOL_VERSIONS = List.of("1.0.0", "2.0.0", "3.0.0", "3.1.0");
+    public static final List<String> SUPPORTED_PROTOCOL_VERSIONS = List.of("1.0.0", "1.1.0", "2.0.0", "3.0.0", "3.1.0");
 
     public static final String LATEST_PROTOCOL_VERSION = "3.1.0";
 
@@ -25,6 +25,8 @@ public final class ProtocolVersions {
 
     static {
         LinkedHashMap<String, String> map = new LinkedHashMap<>();
+        map.put("26.4.1", "3.1.0");
+        map.put("26.4", "3.1.0");
         map.put("26.3", "3.1.0");
         map.put("26.2", "3.0.0");
         map.put("26.1.2", "2.0.0");
