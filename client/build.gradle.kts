@@ -19,9 +19,9 @@ java {
     }
 }
 
-val jacksonVersion = "3.3.0"
+val jacksonVersion = "3.3.1"
 val slf4jVersion = "2.0.20"
-val logbackVersion = "1.6.8"
+val logbackVersion = "1.6.10"
 val junitVersion = "6.1.3"
 
 dependencies {

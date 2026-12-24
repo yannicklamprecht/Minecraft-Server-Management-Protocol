@@ -17,11 +17,11 @@ java {
     }
 }
 
-val jacksonVersion = "3.3.0"
+val jacksonVersion = "3.3.1"
 
 dependencies {
     implementation("tools.jackson.core:jackson-databind:$jacksonVersion")
-    implementation("com.palantir.javapoet:javapoet:0.23.0")
+    implementation("com.palantir.javapoet:javapoet:0.24.0")
 
     testImplementation(platform("org.junit:junit-bom:6.1.3"))
     testImplementation("org.junit.jupiter:junit-jupiter")
